@@ -1,9 +1,24 @@
-SMART BIKE DASHBOARD V30
+SPLENDOR PRO SMART DASHBOARD - FRESH START V1
 
-Based on the approved V13 design and updated for the V30 integration build.
+Files:
+- index.html: dashboard structure
+- style.css: landscape-only layout and responsive landscape sizing
+- app.js: clock, GPS speed, estimated gear, music file player, navigation shortcut
+- splendor-pro-logo.webp: user's supplied original logo, displayed at exactly 182 x 74 CSS pixels
+- manifest.webmanifest: installable web app metadata, landscape orientation
+- sw.js: offline cache
 
-Features included: installable PWA shell, Splendor PRO startup welcome screen, GPS speed display with smoothing, weather lookup via Open-Meteo, local multi-file audio playback, Google Maps directions launch, trip distance/average/max speed estimates, theme and speed-warning settings, optional browser speech commands, and offline caching of core app files.
+Deploy: upload the contents of this folder to the root of a GitHub Pages repository (main branch / root).
 
-Limitations: GPS speed and trip distance are phone-GPS estimates, not motorcycle sensor readings. Gear is estimated from speed. Browser speech recognition depends on browser/network support. Bluetooth pairing, audio DSP/equalizer, 5.1 surround, live phone battery telemetry, fuel/engine sensors and true background navigation are not provided by this web app; use Android settings or dedicated hardware/apps for those. Weather requires internet.
+Important:
+- This first fresh-start build is a layout and interaction foundation, not a finished vehicle-grade instrument cluster.
+- GPS speed requires location permission and a browser/device that provides speed data.
+- Weather, phone, Bluetooth and equalizer controls are visual placeholders in this first build; native APK integration will be developed separately.
+- Landscape is the supported orientation. Portrait shows a rotate-device prompt.
 
-Deploy all files at the repository root over HTTPS. After updating, close the installed app and reopen it; if old files remain, clear the site's storage or wait for the service worker update.
+
+V1.4 GPS improvements:
+- GPS speed display with smoothing and weak-signal handling.
+- Odometer accumulates plausible GPS distance and saves it in this browser on this device.
+- Gear indicator is an estimate based on GPS road speed; it does not read the motorcycle gearbox.
+- Odometer starts at 24,560 km on a fresh browser profile unless a saved value already exists.

@@ -1,101 +1,86 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#030917">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Bike Dash">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
-<title>Bike Dashboard</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#061126">
+  <title>Splendor Pro Smart Dashboard</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="welcome-splash" id="welcomeSplash" aria-label="Welcome screen">
-  <div class="welcome-inner">
-    <img src="splendor-pro-logo.webp" alt="Splendor PRO logo">
-    <h1>Welcome Mohanraj</h1>
-    <p>SMART BIKE DASHBOARD</p>
-    <div class="welcome-loader"><span></span></div>
-  </div>
-</div>
-<header class="topbar">
-  <div class="brand"><span class="bike">🏍</span><b>Bike Dashboard</b></div>
-  <div class="system"><span id="gpsStatus">◉ GPS</span><span>⌁ Bluetooth</span><span class="battery">▰ 92%</span><span id="clock">07:30 AM</span></div>
-</header>
-<div class="shell">
-  <nav class="rail">
-    <button class="rail-btn active" data-action="home" aria-label="Home">⌂</button>
-    <button class="rail-btn" data-action="music" aria-label="Music">♫</button>
-    <button class="rail-btn" data-action="maps" aria-label="Maps">➤</button>
-    <button class="rail-btn" data-action="phone" aria-label="Phone">☎</button>
-    <button class="rail-btn" data-action="apps" aria-label="Apps">▦</button>
-    <button class="rail-btn" data-action="settings" aria-label="Settings">⚙</button>
-  </nav>
-  <main class="content" id="home">
-    <section class="hero-grid">
-      <article class="panel speed-panel">
-        <div class="speed-logo-area"><img class="bike-model-logo" src="splendor-pro-logo.webp" alt="Splendor PRO logo"></div>
-        <div class="speed-ring">
-          <div class="dial-labels" aria-label="Speed scale in kilometers per hour"><span>20</span><span>40</span><span>60</span><span>80</span><span>100</span><span>120</span><span>140</span></div>
-          <div class="speed-value"><strong id="speed">0</strong><span>km/h</span></div>
-          <div class="gear" id="gear">1</div>
+  <div class="rotate-message"><div class="rotate-icon">↻</div><b>Rotate your phone</b><span>This dashboard is designed for landscape mode.</span></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><span class="bike-mark">🏍️</span><span>Bike Dashboard</span></div>
+      <div class="status"><span id="gpsStatus">● GPS OFF</span><span class="bt-status"><svg class="bt-symbol bt-small" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10-5 5V2l5 5L7 17"/></svg> Bluetooth</span><span class="battery">▰ 92%</span><time id="headerClock">--:--</time></div>
+    </header>
+    <main class="dashboard">
+      <nav class="rail" aria-label="Dashboard shortcuts">
+        <button class="rail-btn active" data-target="home" aria-label="Home">⌂</button>
+        <button class="rail-btn" data-target="music" aria-label="Music">♫</button>
+        <button class="rail-btn" data-target="maps" aria-label="Navigation">➤</button>
+        <button class="rail-btn" data-target="phone" aria-label="Phone">☎</button>
+        <button class="rail-btn" data-target="apps" aria-label="Apps">▦</button>
+        <button class="rail-btn" data-target="settings" aria-label="Settings">⚙</button>
+      </nav>
+
+      <section class="speed-card panel" id="home">
+        <img class="logo" src="splendor-pro-logo.webp" alt="Splendor PRO">
+        <div class="speedometer" aria-label="GPS speedometer">
+          <svg class="dial" viewBox="0 0 300 300" role="img" aria-label="Speed dial">
+            <defs><filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+            <circle cx="150" cy="150" r="126" class="ring-outer"/><circle cx="150" cy="150" r="108" class="ring-inner"/>
+            <g id="dialLabels" class="dial-labels"></g>
+          </svg>
+          <div class="speed-readout"><strong id="speedValue">0</strong><em>km/h</em></div>
         </div>
-        <div class="odo">ODO <b>24,560 km</b></div>
-        <div class="gps-line" id="accuracy">Waiting for GPS permission</div>
-      </article>
-      <section class="middle">
-        <article class="clock-panel">
-          <div class="big-clock" id="bigClock">07:30<small> AM</small></div>
-          <div class="date" id="date">Mon, 28 Dec 2026</div>
+        <div class="gear" id="gearValue">N</div>
+        <div class="odo"><span>ODO</span><b id="odoValue">24,560 km</b></div>
+        <div class="gps-note" id="gpsNote">Allow location access for GPS speed</div>
+      </section>
+
+      <section class="middle-column">
+        <article class="clock-card panel">
+          <div class="clock" id="mainClock">06:44<span>PM</span></div>
+          <div class="date" id="dateText">Mon, Dec 28, 2026</div>
         </article>
-        <article class="music-panel" id="music">
+        <article class="music-card panel" id="music">
           <div class="album">♫</div>
-          <div class="music-details">
-            <div class="track-head"><b id="trackName">Ride Beats</b><span>♡</span></div>
-            <div class="artist">Choose a song from your phone</div>
-            <div class="progress"><span id="progress"></span></div>
-            <div class="times"><span id="elapsed">0:00</span><span id="duration">0:00</span></div>
-            <div class="player-controls">
-              <button id="shuffle" aria-label="Shuffle">⤨</button>
-              <button id="prev" aria-label="Back">|◀</button>
-              <button class="play" id="play" aria-label="Play">▶</button>
-              <button id="next" aria-label="Forward">▶|</button>
-              <button id="repeat" aria-label="Repeat">⟳</button>
+          <div class="music-info">
+            <div class="music-heading"><b id="trackName">Ride Beats</b><button class="heart" aria-label="Favorite">♡</button></div>
+            <label class="choose-file">Choose a song from your phone<input id="audioFile" type="file" accept="audio/*"></label>
+            <audio id="audio" preload="metadata"></audio>
+            <div class="progress"><span id="progressFill"></span></div>
+            <div class="times"><span id="currentTime">0:00</span><span id="duration">0:00</span></div>
+            <div class="controls">
+              <button id="shuffleBtn" aria-label="Shuffle">⤨</button><button id="prevBtn" aria-label="Previous">|◀</button><button id="playBtn" class="play" aria-label="Play">▶</button><button id="nextBtn" aria-label="Next">▶|</button><button id="repeatBtn" aria-label="Repeat">⟳</button>
             </div>
           </div>
-          <input id="audioFile" type="file" accept="audio/*" hidden>
-          <audio id="audio"></audio>
         </article>
       </section>
-      <section class="right">
-        <article class="weather-panel">
-          <div class="weather-icon" id="weatherIcon">🌤️</div>
-          <div class="temp" id="weatherTemp">--°C</div>
-          <b id="weatherCondition">Waiting for location</b>
-          <span id="weatherPlace">📍 Allow location access</span>
+
+      <section class="right-column">
+        <article class="weather-card panel">
+          <div class="weather-top"><span class="weather-icon">☀️</span><strong id="temperature">--°C</strong></div>
+          <b id="weatherText">Weather</b><span class="location" id="locationText">📍 Waiting for location</span>
         </article>
-        <article class="maps-panel" id="maps">
-          <div class="map-art"><span class="map-pin">●</span><span class="road"></span></div>
-          <div class="maps-title">Maps</div>
-          <button id="openMaps">Open Navigation ↗</button>
+        <article class="map-card panel" id="maps">
+          <div class="map-art"><span></span></div><h2>Maps</h2>
+          <button id="navBtn" class="nav-button">Open Navigation ↗</button>
         </article>
       </section>
-    </section>
-    <section class="dock" id="apps">
-      <button class="dock-btn phone" id="phone"><span>☎</span><b>Phone</b></button>
-      <button class="dock-btn music" id="musicBtn"><span>♫</span><b>Music</b></button>
-      <button class="dock-btn nav" id="navBtn"><span>➤</span><b>Navigation</b></button>
-      <button class="dock-btn apps-btn" id="appsBtn"><span>▦</span><b>Apps</b></button>
-      <button class="dock-btn eq" id="eqBtn"><span>☷</span><b>Equalizer</b></button>
-      <button class="dock-btn bt" id="btBtn"><span class="bt-mark" aria-hidden="true"><svg viewBox="0 0 32 32" role="img"><path d="M16 2 25 10 18 16 25 22 16 30V2ZM16 16 7 8M16 16 7 24" /></svg></span><b>Bluetooth</b></button>
-    </section>
-  </main>
-</div>
-<script src="app.js"></script>
+
+      <section class="shortcut-row">
+        <button class="shortcut phone" data-action="phone"><span>☎</span>Phone</button>
+        <button class="shortcut music" data-action="music"><span>♫</span>Music</button>
+        <button class="shortcut navigation" data-action="maps"><span>➤</span>Navigation</button>
+        <button class="shortcut apps" data-action="apps"><span>▦</span>Apps</button>
+        <button class="shortcut equalizer" data-action="equalizer"><span>☷</span>Equalizer</button>
+        <button class="shortcut bluetooth" data-action="bluetooth"><svg class="bt-symbol bt-large" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10-5 5V2l5 5L7 17"/></svg>Bluetooth</button>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
 </body>
 </html>
