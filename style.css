@@ -1,0 +1,94 @@
+:root{--cyan:#00c9ff;--line:#164a78;--muted:#a9bfd8}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}body{font-family:Arial,system-ui,sans-serif;color:#f7fbff;background:radial-gradient(ellipse at 54% 40%,#142d56 0,#07152b 46%,#020713 100%)}
+.topbar{height:53px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;border-bottom:1px solid #183c64;background:#030a18ed}.brand{display:flex;align-items:center;gap:12px;font-size:22px}.bike{font-size:30px}.system{display:flex;gap:19px;align-items:center;color:#d7e8fb;font-size:13px}.battery{color:#62eaa5}
+.shell{height:calc(100vh - 53px);display:flex;gap:12px;padding:10px 12px 12px;max-width:1700px;margin:auto}.rail{width:78px;flex:none;border:1px solid #16436c;border-radius:25px;background:linear-gradient(#071a34,#061126);display:flex;flex-direction:column;align-items:center;justify-content:space-around;padding:8px}.rail-btn{border:0;background:transparent;color:#f3f8ff;width:57px;height:57px;border-radius:18px;font-size:31px}.rail-btn.active{background:linear-gradient(145deg,#087cc4,#06448c);box-shadow:0 0 18px #00baff8c;border:1px solid #18d4ff}
+.content{flex:1;min-width:0;min-height:0;height:100%;display:flex;flex-direction:column;gap:12px}.hero-grid{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:1.04fr 1fr .78fr;gap:12px;overflow:hidden}.panel,.clock-panel,.music-panel,.weather-panel,.maps-panel{background:linear-gradient(145deg,#0c1d39ed,#061329f5);border:1px solid #164a78;border-radius:27px;box-shadow:inset 0 1px #ffffff0b,0 10px 28px #0005;min-width:0}.speed-panel{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:13px}.speed-ring{width:min(27vw,calc(100vh - 360px),340px);height:min(27vw,calc(100vh - 360px),340px);max-height:100%;max-width:100%;min-width:190px;min-height:190px;border-radius:50%;border:10px solid #078edb;outline:4px solid #052c59;box-shadow:0 0 14px #00c8ff, inset 0 0 28px #0063b8;background:radial-gradient(circle,#0b2342 0 49%,#06162c 50% 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}.speed-ring:before{content:"";position:absolute;inset:13px;border:2px solid #1b80c4;border-radius:50%;opacity:.65}.dial-labels{position:absolute;inset:0;border-radius:50%;pointer-events:none;font-size:clamp(10px,1vw,14px);font-weight:800;color:#eaf6ff}
+.dial-labels span{position:absolute;line-height:1;white-space:nowrap;text-shadow:0 1px 5px #00152b}
+.dial-labels span:nth-child(1){left:13%;top:42%;transform:translate(-50%,-50%)}
+.dial-labels span:nth-child(2){left:23%;top:25%;transform:translate(-50%,-50%)}
+.dial-labels span:nth-child(3){left:38%;top:15%;transform:translate(-50%,-50%)}
+.dial-labels span:nth-child(4){left:50%;top:12%;transform:translate(-50%,-50%)}
+.dial-labels span:nth-child(5){left:65%;top:15%;transform:translate(-50%,-50%)}
+.dial-labels span:nth-child(6){left:79%;top:25%;transform:translate(-50%,-50%)}
+.dial-labels span:nth-child(7){left:87%;top:42%;transform:translate(-50%,-50%)}.speed-value{display:flex;flex-direction:column;align-items:center;margin-top:14px}.speed-value strong{font-size:clamp(70px,8vw,116px);line-height:.95;text-shadow:0 0 20px #00bfff}.speed-value span{font-size:clamp(16px,1.6vw,23px);font-style:italic}.gear{margin-top:13px;border:2px solid #00d66b;color:#00ed82;border-radius:10px;padding:3px 18px;font-size:24px;font-weight:bold;background:#032b24}.odo{margin-top:12px;border:2px solid #1d6097;border-radius:30px;padding:9px 26px;background:#07172d;font-size:16px;color:#dbeaff}.odo b{font-size:20px;margin-left:12px}.gps-line{font-size:10px;color:#91accb;margin-top:7px}
+.middle{display:grid;grid-template-rows:.9fr 1.1fr;gap:12px;min-height:0}.clock-panel{display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(135deg,#0c1b39d9,#07152cf2),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000') center/cover}.big-clock{font-size:clamp(48px,6.2vw,92px);font-weight:750;letter-spacing:-3px;text-shadow:0 2px 18px #000}.big-clock small{font-size:.35em;letter-spacing:0}.date{font-size:clamp(14px,1.6vw,22px);margin-top:3px;color:#d8e8fa}.music-panel{display:flex;align-items:center;gap:14px;padding:15px}.album{width:clamp(76px,9vw,125px);aspect-ratio:1;border-radius:17px;flex:none;display:grid;place-items:center;font-size:48px;background:linear-gradient(135deg,#d51ac3,#1b65ff);box-shadow:0 0 18px #9c35ff70}.music-details{flex:1;min-width:0}.track-head{display:flex;justify-content:space-between;font-size:clamp(16px,1.7vw,25px)}.track-head span{font-size:30px}.artist{font-size:clamp(12px,1.2vw,17px);color:#c0d1e7;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.progress{height:5px;background:#334b6a;border-radius:9px;margin-top:16px}.progress span{display:block;width:0;height:100%;background:#e342e5;border-radius:9px}.times{display:flex;justify-content:space-between;color:#c3d3e8;font-size:11px;margin-top:5px}.player-controls{display:flex;justify-content:space-between;align-items:center;margin-top:8px}.player-controls button{border:0;background:transparent;color:#f4f8ff;font-size:20px}.player-controls .play{border:2px solid #00caff;border-radius:50%;width:48px;height:48px;background:#082a51;box-shadow:0 0 15px #00baff}
+.right{display:grid;grid-template-rows:.85fr 1.15fr;gap:12px;min-height:0}.weather-panel{display:grid;grid-template-columns:1fr 1fr;align-content:center;justify-items:center;gap:5px;padding:12px}.weather-icon{font-size:clamp(34px,4vw,58px)}.temp{font-size:clamp(34px,4vw,58px);font-weight:bold}.weather-panel b,.weather-panel>span{grid-column:1/-1;font-size:clamp(12px,1.4vw,18px)}.weather-panel>span{color:#c2d5ed}.maps-panel{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:14px;background:linear-gradient(145deg,#0b294b,#07152d)}.map-art{position:absolute;inset:0;background:linear-gradient(150deg,#16436b,#0a2546 55%,#07152d)}.road{position:absolute;width:160%;height:55%;left:-25%;top:18%;border:10px solid #0e8fd2;border-left-color:transparent;border-right-color:transparent;transform:rotate(-24deg);border-radius:50%;box-shadow:0 0 15px #00bfff}.map-pin{position:absolute;top:24%;left:46%;font-size:68px;color:#ffcc35;text-shadow:0 0 15px #ffc400}.maps-title{z-index:1;font-size:clamp(22px,2.3vw,34px);font-weight:bold;text-shadow:0 2px 8px #000}.maps-panel button{z-index:1;margin-top:8px;border:1px solid #3ccaff;border-radius:12px;padding:9px 17px;color:white;background:#075c9d;font-weight:bold}
+.dock{height:clamp(92px,16vh,124px);min-height:92px;max-height:124px;flex:0 0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.dock-btn{border-radius:24px;border:1px solid #24527d;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;box-shadow:inset 0 1px #ffffff25,0 8px 18px #0004}.dock-btn span{font-size:clamp(32px,4vw,58px);line-height:1}.dock-btn b{font-size:clamp(12px,1.4vw,20px)}.phone{background:linear-gradient(145deg,#087d65,#043c39)}.music{background:linear-gradient(145deg,#9a2bc4,#40145f)}.nav{background:linear-gradient(145deg,#078ed1,#063b7c)}.apps-btn{background:linear-gradient(145deg,#ff9b19,#8d3600)}.eq{background:linear-gradient(145deg,#9d5be8,#40217e)}.bt{background:linear-gradient(145deg,#087ac5,#06346f)}
+@media(max-width:850px){.speed-ring{width:min(25vw,calc(100vh - 300px),290px);height:min(25vw,calc(100vh - 300px),290px);min-width:170px;min-height:170px}.topbar{height:42px;padding:0 10px}.brand{font-size:15px}.bike{font-size:20px}.system{gap:8px;font-size:10px}.shell{height:calc(100vh - 42px);padding:6px;gap:6px}.rail{width:48px;border-radius:17px}.rail-btn{width:39px;height:44px;font-size:23px}.hero-grid{grid-template-columns:1fr 1fr .8fr;gap:6px}.middle,.right{gap:6px}.panel,.clock-panel,.music-panel,.weather-panel,.maps-panel{border-radius:17px}.speed-ring{min-width:180px;min-height:180px;border-width:6px}.odo{padding:6px 12px;font-size:11px}.odo b{font-size:13px}.music-panel{padding:8px;gap:8px}.album{width:55px}.player-controls .play{width:35px;height:35px}.player-controls button{font-size:15px}.dock{gap:6px;height:100px}.dock-btn{border-radius:15px}}
+@media(max-width:600px){html,body{overflow:auto}.content{height:auto;min-height:0}.hero-grid{overflow:visible}.shell{height:auto;min-height:calc(100vh - 42px);flex-direction:column}.rail{width:100%;height:48px;flex-direction:row}.content{min-height:calc(100vh - 110px)}.hero-grid{grid-template-columns:1fr 1fr}.speed-panel{grid-row:span 2}.middle{grid-template-rows:1fr 1fr}.right{grid-column:1/-1;grid-template-columns:1fr 1fr;grid-template-rows:170px}.dock{grid-template-columns:repeat(3,1fr);height:auto}.dock-btn{height:90px}}
+
+/* V5: crisp, recognizable Bluetooth rune icon */
+.dock-btn .bt-mark{display:grid;place-items:center;width:clamp(32px,4vw,58px);height:clamp(32px,4vw,58px);line-height:1}
+.dock-btn .bt-mark svg{width:100%;height:100%;overflow:visible}
+.dock-btn .bt-mark path{fill:none;stroke:#eafaff;stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}
+
+
+/* V9: Splendor PRO logo overlay; does not take up layout space */
+.speed-panel{position:relative}
+.bike-model-logo{position:absolute;z-index:5;top:8px;left:50%;transform:translateX(-50%);width:min(52%,200px);height:34px;object-fit:contain;object-position:center;pointer-events:none;filter:drop-shadow(0 0 8px #007bffcc)}
+@media(max-width:850px){.bike-model-logo{top:6px;width:min(50%,155px);height:28px}}
+
+/* V13: compact landscape viewport and visible shortcut dock */
+@media (orientation:landscape) and (max-height:520px){
+  html,body{height:100%;overflow:hidden}
+  .topbar{height:38px;padding:0 12px}
+  .brand{font-size:16px}.bike{font-size:22px}.system{font-size:10px;gap:10px}
+  .shell{height:calc(100dvh - 38px);min-height:0;padding:5px 8px 7px;gap:7px}
+  .rail{width:48px;padding:4px;border-radius:15px}.rail-btn{width:38px;height:38px;font-size:22px}
+  .content{height:100%;min-height:0;gap:7px}
+  .hero-grid{min-height:0;gap:7px}
+  .speed-ring{width:min(24vw,calc(100dvh - 190px),250px);height:min(24vw,calc(100dvh - 190px),250px);min-width:145px;min-height:145px;border-width:6px}
+  .bike-model-logo{top:4px;width:min(46%,135px);height:24px}
+  .speed-value{margin-top:8px}.speed-value strong{font-size:clamp(48px,7vw,78px)}.speed-value span{font-size:14px}
+  .gear{margin-top:7px;padding:2px 12px;font-size:17px}.odo{margin-top:6px;padding:4px 10px;font-size:10px}.odo b{font-size:11px}.gps-line{font-size:9px;margin-top:3px}
+  .middle,.right{gap:7px}.clock-panel,.music-panel,.weather-panel,.maps-panel{border-radius:16px}
+  .big-clock{font-size:clamp(40px,5vw,64px)}.date{font-size:13px}
+  .music-panel{padding:6px;gap:7px}.album{width:45px}.track-head{font-size:15px}.artist{font-size:10px;margin-top:2px}.progress{margin-top:7px}.player-controls{margin-top:4px}.player-controls .play{width:30px;height:30px}
+  .weather-panel{padding:7px}.weather-icon{font-size:30px}.temp{font-size:32px}.weather-panel b,.weather-panel>span{font-size:11px}
+  .dock{height:clamp(58px,13dvh,76px);min-height:58px;max-height:76px;gap:7px}
+  .dock-btn{border-radius:13px;gap:3px}.dock-btn span{font-size:clamp(22px,3vw,34px)}.dock-btn b{font-size:11px}
+}
+
+/* V30 final integration additions */
+.welcome-splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(ellipse at center,#071b3b 0,#02040b 70%);transition:opacity .65s ease,visibility .65s ease}.welcome-splash.hide{opacity:0;visibility:hidden;pointer-events:none}.welcome-inner{text-align:center;width:min(82vw,680px);padding:20px}.welcome-inner img{width:min(80vw,620px);max-height:42vh;object-fit:contain;filter:drop-shadow(0 0 16px #087cff) drop-shadow(0 0 35px #005eff);animation:logoPulse 2s ease-in-out infinite alternate}.welcome-inner h1{font-size:clamp(26px,5vw,48px);color:#f5fbff;text-shadow:0 0 12px #00aaff,0 0 26px #006bff;margin:22px 0 8px}.welcome-inner p{letter-spacing:.22em;color:#51dfff;font-weight:700;font-size:clamp(11px,1.8vw,16px)}.welcome-loader{height:4px;width:65%;margin:25px auto;background:#173451;border-radius:8px;overflow:hidden}.welcome-loader span{display:block;height:100%;width:40%;background:#00c9ff;box-shadow:0 0 12px #00c9ff;animation:loadBar 2.5s ease-in-out infinite}@keyframes logoPulse{to{filter:drop-shadow(0 0 25px #087cff) drop-shadow(0 0 48px #005eff)}}@keyframes loadBar{from{transform:translateX(-110%)}to{transform:translateX(270%)}}.trip-strip{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:7px;color:#9ec7e9;font-size:10px}.trip-strip b{color:#fff}.quick-tools{display:flex;gap:8px;justify-content:flex-end}.quick-tools button,.settings-card button,.settings-card select,.settings-card input{border:1px solid #167db4;border-radius:9px;padding:7px 12px;background:#082443;color:#eaf8ff}.settings-modal{position:fixed;inset:0;z-index:8000;background:#000a;display:grid;place-items:center;padding:20px}.settings-modal[hidden]{display:none}.settings-card{position:relative;width:min(92vw,420px);padding:24px;border:1px solid #0bbcff;border-radius:18px;background:#07172d;box-shadow:0 0 30px #007bff66}.settings-card label{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:16px 0}.close-settings{position:absolute;right:12px;top:12px}.settings-card p{color:#9bb8d4;font-size:12px}
+:root[data-theme="green"]{--cyan:#00e68a;--line:#126b55} :root[data-theme="red"]{--cyan:#ff4268;--line:#773044}
+@media (orientation:landscape) and (max-height:520px){.quick-tools{display:none}.trip-strip{font-size:9px;margin-top:3px}}
+
+/* V30.1: separate the supplied Splendor PRO logo from the speedometer dial */
+.speed-panel{justify-content:flex-start;gap:0;padding:10px 12px}
+.speed-logo-area{height:clamp(38px,6vh,64px);width:100%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;margin-bottom:5px}
+.speed-logo-area .bike-model-logo{position:static;transform:none;width:min(68%,230px);height:100%;object-fit:contain;filter:drop-shadow(0 0 8px #007bffcc)}
+.speed-ring{flex:0 0 auto}
+@media (orientation:landscape) and (max-height:520px){
+ .speed-panel{justify-content:flex-start;padding:5px 8px}
+ .speed-logo-area{height:clamp(24px,5.8vh,38px);margin-bottom:2px}
+ .speed-logo-area .bike-model-logo{width:min(60%,160px);height:100%}
+}
+
+/* V30.2 fixes: separated logo, visible music controls, compact landscape layout */
+.speed-panel{justify-content:flex-start!important;gap:4px!important;overflow:hidden}
+.speed-logo-area{height:42px!important;min-height:42px!important;flex:0 0 42px!important;margin:0 0 5px!important}
+.speed-logo-area .bike-model-logo{position:static!important;top:auto!important;left:auto!important;transform:none!important;width:min(62%,190px)!important;height:40px!important;max-height:40px!important;object-fit:contain!important}
+.speed-ring{width:clamp(150px,24vh,225px)!important;height:clamp(150px,24vh,225px)!important;min-width:0!important;min-height:0!important;flex:0 0 auto!important}
+.speed-panel .odo{margin-top:5px!important}
+.music-panel{position:relative;overflow:visible;min-height:0;padding:8px!important;gap:8px!important;align-items:center}
+.music-details{min-width:0;width:100%}
+.player-controls{display:flex!important;visibility:visible!important;opacity:1!important;margin-top:5px!important;gap:4px}
+.player-controls button{min-width:28px;min-height:28px;padding:2px!important;font-size:16px!important}
+.player-controls .play{width:34px!important;height:34px!important}
+@media (orientation:landscape) and (max-height:600px){
+ .shell{height:calc(100dvh - 42px)!important}
+ .content{height:100%!important;min-height:0!important}
+ .hero-grid{min-height:0!important;grid-template-columns:1fr 1fr .8fr!important;overflow:hidden!important}
+ .middle{display:grid!important;grid-template-rows:minmax(105px,.7fr) minmax(0,1.3fr)!important;min-height:0!important}
+ .clock-panel{min-height:0!important;padding:5px!important}
+ .music-panel{min-height:0!important;padding:5px!important}
+ .album{width:42px!important}
+ .progress{margin-top:5px!important}
+ .times{margin-top:2px!important}
+ .player-controls{margin-top:2px!important}
+ .dock{height:clamp(58px,12vh,76px)!important;min-height:58px!important;max-height:76px!important}
+ .speed-logo-area{height:34px!important;min-height:34px!important;flex-basis:34px!important;margin-bottom:2px!important}
+ .speed-logo-area .bike-model-logo{height:32px!important;max-height:32px!important;width:min(58%,150px)!important}
+ .speed-ring{width:clamp(140px,23vh,190px)!important;height:clamp(140px,23vh,190px)!important}
+}
